@@ -9,13 +9,16 @@ Italy, Netherlands and Sweden expressed need to localise.
 A manual harcoded effort per country could initially be faster to market but Peter and Aldo had a dialogue regarding automation and building a simplified onboarding experience for new countries and languages.
 
 **Technical alternatives**
-Different alternatives where discussed. One was related to using tools for looking through source code to automatically find text for translation.
+
+Different alternatives where discussed. 
+
+- One was related to using tools for looking through source code to automatically find text for translation.
 
 There where a need to perform an update on the MVP to make it language aware.
 
 There seemed to be tw different approaches. One where using dynamic variables and a reference lookup source where the hardcoded text needed to be changed and replaced and the text needed to be put in another central source of refernce.
 
-Another approach was using a similar one source for reference of translations but that could keep the sourcecode of existing hardcoded text to be unchanged and still be hardcoded. That approach used another way of registering each translatable component in the gui that needed to be translated.
+- Another approach was using a similar one source for reference of translations but that could keep the sourcecode of existing hardcoded text to be unchanged and still be hardcoded. That approach used another way of registering each translatable component in the gui that needed to be translated.
 
 
 

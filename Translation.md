@@ -24,20 +24,28 @@ Tommy saw a brilliant post by Saun. [A Translation module](https://anvil.works/l
 
 
 A dropdown to select the language for translation
-![Sample language dropdown](https://drive.google.com/file/d/1UGEVdr1ynN1Y_u4y2iCoy58cnY2aRwDA/view?usp=sharing
-)
 
 ![[images/translation/select_language_dropdown.png]]
  
+Code snippets needed ( initial ... more was needed ... a bug showed later ...)
 
+![[images/translation/code_snippets_neeeded.png]]
+
+Sample of a page translated to Swedish - SE -locale
+
+![[images/translation/translated_sample_swedish.png]]
 
 **Bug and Solution**
 
 Aldo found a bug and solution - reported back to Saun
 
+[A Translation module bug and solution reported](https://anvil.works/forum/t/bug-in-localisation-library/4699)
+
 The Translation module "worked" but had some issues with a "KeyError" message complaining on the locale was missing or incorrect for not succefully mapped entries in the dictionary.
 
-[A Translation module bug and solution reported](https://anvil.works/forum/t/bug-in-localisation-library/4699)
+![[images/translation/keyError_bug_solution.png]]
+
+
 
 Tommy verified the bug - same behaviour - applied Aldos fix which fixed and solved the problem.
 

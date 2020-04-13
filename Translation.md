@@ -29,6 +29,27 @@ Code snippets needed ( initial ... more was needed ... a bug showed later ...)
 Aldo was “done” with a first iteration of a code that used a hybrid - yaml to get text out of source and
 then generated the Translation according to the post I mentioned from Saun.
 
+In my clone I exported my WGACAUKDEVTEST.yaml file.
+
+![[images/translation/WGACADEVTEST.yaml.png]]
+
+I executed specific code from Aldo to read yaml and to produce an output.py file.
+
+![[images/translation/code_yaml_topy.png]]
+
+It generated an output.py file which I then modified for the Swedish SE Locale and translation.
+
+![[images/translation/output_se_1.png]]
+
+The outputed py-file than served as the master for the snippets and instructions in how to update the different fields
+in the right page in the app.
+
+![[images/translation/output_se_2.png]]
+
+
+
+
+
 In my fork I exported the project yaml file - execeuted the code to get the output.py generated
 
 Aldo provided an instruction - with a step by step …

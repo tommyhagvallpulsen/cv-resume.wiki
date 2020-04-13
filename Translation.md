@@ -89,4 +89,9 @@ The following 2 lines where also needed:
 
 Tommy verified the bug - same behaviour - applied Aldos fix which fixed and solved the problem.
 
+We still have to find more fields to translate. Some pages is not yet in the yaml-file. 
+Other components such as Buttons, Dropdowns with text is not within the yaml. They do not have 'text' attribute.
+Dropdown is a list of items as well and it is not sure how the Translate module yet support that.
+
+Needs to be verified and checked with Saun
 

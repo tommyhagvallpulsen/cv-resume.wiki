@@ -2,12 +2,13 @@ Some stuff
 
 
 
-
+**Bug and Solution**
 
 Aldo found a bug and solution - reported back to Saun
 
-- The Translation module "worked" but had some issues with a "KeyError" message complaining on the locale was missing or incorrect for not succefully mapped entries in the dictionary.
-[Bug and solution reported](https://anvil.works/forum/t/bug-in-localisation-library/4699)
+The Translation module "worked" but had some issues with a "KeyError" message complaining on the locale was missing or incorrect for not succefully mapped entries in the dictionary.
+
+[A Translation module bug and solution reported](https://anvil.works/forum/t/bug-in-localisation-library/4699)
 
 Tommy verified the bug - same behaviour - applied Aldos fix which fixed and solved the problem.
 

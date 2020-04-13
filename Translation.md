@@ -28,6 +28,25 @@ Code snippets needed ( initial ... more was needed ... a bug showed later ...)
 
 ![[images/translation/code_snippets_neeeded.png]]
 
+Aldo was “done” with a first iteration of a code that used a hybrid - yaml to get text out of source and
+then generated the Translation according to the post I mentioned from Saun.
+
+In my fork I exported the project yaml file - execeuted the code to get the output.py generated
+
+Aldo provided an instruction - with a step by step …
+
+Tommy translated the text to swedish in to a copy output_se.py with code and instructions from Aldo.
+Went to the Translation Core module from Sauns Translation Demo sample
+
+Copy the existing Translation module
+Created the same Translation module
+Pasted the Translation code
+Added a Dependancy to Translation module
+Added from Translations import Translations in all pages
+Added the snippets according to the instruction on all pages/forms
+Addes the dictionary with the translation to the main/init
+Tested just starting the project
+First pages looked “OK”
 Sample of a page translated to Swedish - SE -locale
 
 ![[images/translation/translated_sample_swedish.png]]

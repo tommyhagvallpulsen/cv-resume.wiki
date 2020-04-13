@@ -20,18 +20,18 @@ Tommy saw a brilliant post by Saun. [A Translation module](https://anvil.works/l
 
 A dropdown to select the language for translation
 
-![[images/translation/select_language_dropdown.png]]
+[[images/translation/select_language_dropdown.png]]
  
 Code snippets needed ( initial ... more was needed ... a bug showed later ...)
 
-![[images/translation/code_snippets_neeeded.png]]
+[[images/translation/code_snippets_neeeded.png]]
 
 Aldo was “done” with a first iteration of a code that used a hybrid - yaml to get text out of source and
 then generated the Translation according to the post I mentioned from Saun.
 
 In my clone I exported my WGACAUKDEVTEST.yaml file.
 
-![[images/translation/WGACADEVTEST.yaml.png]]
+[[images/translation/WGACADEVTEST.yaml.png]]
 
 I executed specific code from Aldo to read yaml and to produce an output.py file.
 
@@ -39,12 +39,12 @@ I executed specific code from Aldo to read yaml and to produce an output.py file
 
 It generated an output.py file which I then modified for the Swedish SE Locale and translation.
 
-![[images/translation/output_se_1.png]]
+[[images/translation/output_se_1.png]]
 
 The outputed py-file than served as the master for the snippets and instructions in how to update the different fields
 in the right page in the app.
 
-![[images/translation/output_se_2.png]]
+[[images/translation/output_se_2.png]]
 
 
 
@@ -68,7 +68,7 @@ Tested just starting the project
 First pages looked “OK”
 Sample of a page translated to Swedish - SE -locale
 
-![[images/translation/translated_sample_swedish.png]]
+[[images/translation/translated_sample_swedish.png]]
 
 **Bug and Solution**
 
@@ -78,7 +78,7 @@ Aldo found a bug and solution - reported back to Saun
 
 The Translation module "worked" but had some issues with a "KeyError" message complaining on the locale was missing or incorrect for not succefully mapped entries in the dictionary.
 
-![[images/translation/keyError_bug_solution.png]]
+[[images/translation/keyError_bug_solution.png]]
 
 The following 2 lines where also needed:
 

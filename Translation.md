@@ -18,6 +18,10 @@ There seemed to be two different approaches.
 
 - Another approach was using a similar one source for reference of translations but that could keep the sourcecode of existing hardcoded text to be unchanged and still be hardcoded. That approach used another way of registering each translatable component in the gui that needed to be translated.
 
+*Emerging hybrid solution**
+
+Tommy saw a post by Saun. [A Translation module](https://anvil.works/library/localisation)
+ 
 
 
 **Bug and Solution**

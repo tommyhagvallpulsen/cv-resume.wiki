@@ -1,0 +1,56 @@
+**Need for translation**
+
+Labels, texts, wordings used on the pages and in most gui-element has a language specific text which is hardcoded in the first MVP version. (Created in UK for UK)
+
+Discussions in how translations could be made
+
+Italy, Netherlands and Sweden expressed need to localise.
+
+A manual harcoded effort per country could initially be faster to market but Peter and Aldo had a dialogue regarding automation and building a simplified onboarding experience for new countries and languages.
+
+**Technical alternatives**
+
+Different alternatives where discussed. One was related to using tools for looking through source code to automatically find text for translation. There where a need to perform an update on the MVP to make it language aware.
+
+There seemed to be two different approaches. 
+
+- One where using dynamic variables and a reference lookup source where the hardcoded text needed to be changed and replaced and the text needed to be put in another central source of reference.
+
+- Another approach was using a similar one source for reference of translations but that could keep the sourcecode of existing hardcoded text to be unchanged and still be hardcoded. That approach used another way of registering each translatable component in the gui that needed to be translated.
+
+**Emerging hybrid solution**
+
+Tommy saw a brilliant post by Saun. [A Translation module](https://anvil.works/library/localisation)
+
+
+A dropdown to select the language for translation
+![Sample language dropdown](https://drive.google.com/file/d/1UGEVdr1ynN1Y_u4y2iCoy58cnY2aRwDA/view?usp=sharing
+)
+
+[[https://drive.google.com/file/d/1UGEVdr1ynN1Y_u4y2iCoy58cnY2aRwDA/view?usp=sharing|alt=dropdown]]
+ 
+
+
+**Bug and Solution**
+
+Aldo found a bug and solution - reported back to Saun
+
+The Translation module "worked" but had some issues with a "KeyError" message complaining on the locale was missing or incorrect for not succefully mapped entries in the dictionary.
+
+[A Translation module bug and solution reported](https://anvil.works/forum/t/bug-in-localisation-library/4699)
+
+Tommy verified the bug - same behaviour - applied Aldos fix which fixed and solved the problem.
+
+
+
+
+
+The current Test version of WGACA can be found at: http://www.southwestlondon.tv/wgaca
+
+Peter's Top Three Wiki Tips:
+
+Create a new page and insert it as a link: [[New Page Full Title|New-Page-Label]]
+
+Insert an image link: ![Image Name](https://.../image.png)
+
+Insert an external link: [Link Name](https://...)

@@ -61,6 +61,9 @@ The Translation module "worked" but had some issues with a "KeyError" message co
 
 ![[images/translation/keyError_bug_solution.png]]
 
+The following 2 lines was also needed:
+    Translations.set_locale('SE')
+    Translations.initialise('SE')
 
 
 Tommy verified the bug - same behaviour - applied Aldos fix which fixed and solved the problem.

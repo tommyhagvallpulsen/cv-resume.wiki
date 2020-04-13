@@ -14,13 +14,20 @@ Different alternatives where discussed. One was related to using tools for looki
 
 There seemed to be two different approaches. 
 
-- One where using dynamic variables and a reference lookup source where the hardcoded text needed to be changed and replaced and the text needed to be put in another central source of refernce.
+- One where using dynamic variables and a reference lookup source where the hardcoded text needed to be changed and replaced and the text needed to be put in another central source of reference.
 
 - Another approach was using a similar one source for reference of translations but that could keep the sourcecode of existing hardcoded text to be unchanged and still be hardcoded. That approach used another way of registering each translatable component in the gui that needed to be translated.
 
-*Emerging hybrid solution**
+**Emerging hybrid solution**
 
-Tommy saw a post by Saun. [A Translation module](https://anvil.works/library/localisation)
+Tommy saw a brilliant post by Saun. [A Translation module](https://anvil.works/library/localisation)
+
+
+A dropdown to select the language for translation
+![Sample language dropdown](https://drive.google.com/file/d/1UGEVdr1ynN1Y_u4y2iCoy58cnY2aRwDA/view?usp=sharing
+)
+
+
  
 
 

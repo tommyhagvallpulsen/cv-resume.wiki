@@ -1,8 +1,6 @@
 **Need for translation**
 
-Labels, texts, wordings used on the pages and in most gui-element has a language specific text which is hardcoded in the first MVP version. (Created in UK for UK)
-
-Discussions in how translations could be made
+Labels, texts, wordings used on the pages and in most gui-element has a language specific text which is hardcoded in the first MVP version. (made for UK)
 
 Italy, Netherlands and Sweden expressed need to localise.
 
@@ -10,7 +8,7 @@ A manual harcoded effort per country could initially be faster to market but Pet
 
 **Technical alternatives**
 
-Different alternatives where discussed. One was related to using tools for looking through source code to automatically find text for translation. There where a need to perform an update on the MVP to make it language aware.
+Two different alternatives where discussed. One was related to using tools for looking through source code to automatically find text for translation. There where a need to perform an update on the MVP to make it language aware.
 
 There seemed to be two different approaches. 
 
@@ -21,7 +19,6 @@ There seemed to be two different approaches.
 **Emerging hybrid solution**
 
 Tommy saw a brilliant post by Saun. [A Translation module](https://anvil.works/library/localisation)
-
 
 A dropdown to select the language for translation
 
@@ -50,15 +47,3 @@ The Translation module "worked" but had some issues with a "KeyError" message co
 Tommy verified the bug - same behaviour - applied Aldos fix which fixed and solved the problem.
 
 
-
-
-
-The current Test version of WGACA can be found at: http://www.southwestlondon.tv/wgaca
-
-Peter's Top Three Wiki Tips:
-
-Create a new page and insert it as a link: [[New Page Full Title|New-Page-Label]]
-
-Insert an image link: ![Image Name](https://.../image.png)
-
-Insert an external link: [Link Name](https://...)
